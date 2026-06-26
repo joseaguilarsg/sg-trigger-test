@@ -11,7 +11,7 @@ variable "greeting" {
 }
 
 resource "random_pet" "name" {
-  length = 2
+  length = 3
 }
 
 resource "null_resource" "noop" {
