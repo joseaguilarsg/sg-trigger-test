@@ -7,7 +7,7 @@ terraform {
 
 variable "greeting" {
   type    = string
-  default = "hello from stackguardian"
+  default = "hello from stackguardian — trigger test 1"
 }
 
 resource "random_pet" "name" {
